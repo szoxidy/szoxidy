@@ -42,6 +42,15 @@
 - 📚 **[media-shelf](https://github.com/szoxidy/media-shelf)** — 书页与光影，自用的书影音清单和浏览器阅读器。
 - 🧭 **[websites](https://github.com/szoxidy/websites)** — 网站导航页。
 - 🎮 **[lol-stats-card](https://github.com/szoxidy/lol-stats-card)** — 英雄联盟战绩 SVG 卡片。
+- 📊 **[umami-lens](https://github.com/szoxidy/umami-lens)** — 自托管 Umami 统计看板。
+
+### 🤝 开源贡献
+
+[![yetone/magpie](https://img.shields.io/github/stars/yetone/magpie?style=for-the-badge&logo=github&label=yetone%2Fmagpie&color=5B6EAE)](https://github.com/yetone/magpie)
+
+- **[yetone/magpie](https://github.com/yetone/magpie)** — 已合入 2 次提交：
+  - [`cc19c48a`](https://github.com/yetone/magpie/commit/cc19c48a) — `gateway tests: compare Skydive candidates with their transport (#11424)`
+  - [`26144c42`](https://github.com/yetone/magpie/commit/26144c42) — `gateway tests: ignore process-wide allocation noise in signers check`
 
 有些笔记以前就写过，得空才慢慢翻出来整理。博客和小站都会接着更，想到什么就改什么。
 
