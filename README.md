@@ -4,10 +4,8 @@
 <p align="center">
   <a href="https://www.szoxidy.com/"><img alt="个人主页" src="https://img.shields.io/badge/Home-个人主页-5B6EAE?style=for-the-badge&amp;logo=homepage&amp;logoColor=white"></a>
   <a href="https://blog.szoxidy.com/"><img alt="博客" src="https://img.shields.io/badge/Blog-博客-BA985A?style=for-the-badge&amp;logo=hexo&amp;logoColor=white"></a>
-  <a href="mailto:szoxidy@gmail.com"><img alt="联系我" src="https://img.shields.io/badge/Mail-联系我-9874AD?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  <a href="mailto:i@szoxidy.com"><img alt="联系我" src="https://img.shields.io/badge/Mail-联系我-9874AD?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
-
-很多东西都是边学边试出来的，踩过的坑和冒出来的想法顺手记着，以后翻回来还能接上。
 
 ### 🧩 正在使用和学习
 
@@ -37,7 +35,8 @@
 | 📊 **[umami-lens](https://github.com/szoxidy/umami-lens)** | 极简自托管 Umami 统计工作台，含独立世界 / 省州地图 | [stats.szoxidy.com](https://stats.szoxidy.com/) |
 | 🎮 **[lol-stats-card](https://github.com/szoxidy/lol-stats-card)** | 英雄联盟战绩 SVG 卡片工作台，零依赖多队列筛选 | [lol.szoxidy.com](https://lol.szoxidy.com/) |
 | 🧭 **[websites](https://github.com/szoxidy/websites)** | 个人网站导航，收集常用网站与工具 | [www.szoxidy.com/websites](https://www.szoxidy.com/websites/) |
-| 🎆 **烟花** &amp; **状态监控** | 像素城市烟花小站 &amp; 自托管站点可用性监控 | [烟花](https://firework.szoxidy.com/) · [状态](https://status.szoxidy.com/) |
+| 🎆 **放一场烟花** | 像素城市烟花小站 | [firework.szoxidy.com](https://firework.szoxidy.com/) |
+| 🟢 **服务状态** | 自托管站点可用性监控 | [status.szoxidy.com](https://status.szoxidy.com/) |
 
 ### 🤝 开源贡献
 
@@ -53,8 +52,6 @@
 - [十种经典排序算法整理](https://blog.szoxidy.com/posts/ten-classic-sorting-algorithms/) `2026-08-30`
 - [第一篇文章](https://blog.szoxidy.com/posts/%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0/) `2023-11-16`
 <!-- BLOG-POST-LIST:END -->
-
-有些笔记以前就写过，得空才慢慢翻出来整理。博客和小站都会接着更，想到什么就改什么。
 
 ---
 
