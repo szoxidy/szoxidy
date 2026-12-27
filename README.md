@@ -14,6 +14,7 @@
 <p align="center">
   <a href="https://www.python.org/" title="Python"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/python-light.svg"><img src="./icons/python-dark.svg" alt="Python" title="Python" width="48" height="48"></picture></a>&nbsp;
   <a href="https://isocpp.org/" title="C++"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/cpp-light.svg"><img src="./icons/cpp-dark.svg" alt="C++" title="C++" width="48" height="48"></picture></a>&nbsp;
+  <a href="https://go.dev/" title="Go"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/go-light.svg"><img src="./icons/go-dark.svg" alt="Go" title="Go" width="48" height="48"></picture></a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/js-light.svg"><img src="./icons/js-dark.svg" alt="JavaScript" title="JavaScript" width="48" height="48"></picture></a>&nbsp;
   <a href="https://www.typescriptlang.org/" title="TypeScript"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/ts-light.svg"><img src="./icons/ts-dark.svg" alt="TypeScript" title="TypeScript" width="48" height="48"></picture></a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/html-light.svg"><img src="./icons/html-dark.svg" alt="HTML" title="HTML" width="48" height="48"></picture></a>&nbsp;
@@ -27,30 +28,31 @@
   <a href="https://obsidian.md/" title="Obsidian"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/obsidian-light.svg"><img src="./icons/obsidian-dark.svg" alt="Obsidian" title="Obsidian" width="48" height="48"></picture></a>
 </p>
 
-### 🌏 我的小网站
+### 📦 个人项目与小站
 
-[![网站导航](https://img.shields.io/badge/Explore-网站导航-527A9C?style=for-the-badge&logo=safari&logoColor=white)](https://www.szoxidy.com/websites/)
-[![书页与光影](https://img.shields.io/badge/Shelf-书页与光影-5E7450?style=for-the-badge&logo=bookstack&logoColor=white)](https://shelf.szoxidy.com/)
-[![放一场烟花](https://img.shields.io/badge/Firework-放一场烟花-BB718F?style=for-the-badge)](https://firework.szoxidy.com/)
-[![服务状态](https://img.shields.io/badge/Status-服务状态-4F967E?style=for-the-badge&logo=uptimekuma&logoColor=white)](https://status.szoxidy.com/)
-
-平时自用的几个小站，放导航、书影音和烟花，顺便盯着它们别挂。
-
-### 📦 这里放了什么
-
-- 📝 **[szoxidy.github.io](https://github.com/szoxidy/szoxidy.github.io)** — 个人博客。
-- 📚 **[media-shelf](https://github.com/szoxidy/media-shelf)** — 书页与光影，自用的书影音清单和浏览器阅读器。
-- 🧭 **[websites](https://github.com/szoxidy/websites)** — 网站导航页。
-- 🎮 **[lol-stats-card](https://github.com/szoxidy/lol-stats-card)** — 英雄联盟战绩 SVG 卡片。
-- 📊 **[umami-lens](https://github.com/szoxidy/umami-lens)** — 自托管 Umami 统计看板。
+| 项目 | 说明 | 在线体验 |
+| --- | --- | --- |
+| 📝 **[szoxidy.github.io](https://github.com/szoxidy/szoxidy.github.io)** | 个人博客，记录算法笔记、工具排错与静态站点折腾 | [blog.szoxidy.com](https://blog.szoxidy.com/) |
+| 📚 **[media-shelf](https://github.com/szoxidy/media-shelf)** | 书页与光影，纯静态书影音收藏与浏览器 EPUB/PDF 阅读器 | [shelf.szoxidy.com](https://shelf.szoxidy.com/) |
+| 📊 **[umami-lens](https://github.com/szoxidy/umami-lens)** | 极简自托管 Umami 统计工作台，含独立世界 / 省州地图 | [stats.szoxidy.com](https://stats.szoxidy.com/) |
+| 🎮 **[lol-stats-card](https://github.com/szoxidy/lol-stats-card)** | 英雄联盟战绩 SVG 卡片工作台，零依赖多队列筛选 | [lol.szoxidy.com](https://lol.szoxidy.com/) |
+| 🧭 **[websites](https://github.com/szoxidy/websites)** | 个人网站导航，收集常用网站与工具 | [www.szoxidy.com/websites](https://www.szoxidy.com/websites/) |
+| 🎆 **烟花** &amp; **状态监控** | 像素城市烟花小站 &amp; 自托管站点可用性监控 | [烟花](https://firework.szoxidy.com/) · [状态](https://status.szoxidy.com/) |
 
 ### 🤝 开源贡献
 
-[![yetone/magpie](https://img.shields.io/github/stars/yetone/magpie?style=for-the-badge&logo=github&label=yetone%2Fmagpie&color=5B6EAE)](https://github.com/yetone/magpie)
+| 项目 | 参与方向 | 记录 |
+| --- | --- | --- |
+| **[yetone/magpie](https://github.com/yetone/magpie)** &nbsp;<img src="https://img.shields.io/github/stars/yetone/magpie?style=flat-square&amp;logo=github&amp;label=&amp;color=5B6EAE" alt="stars" align="absmiddle"> | Go 网关与测试稳定性修复 | [查看合并提交](https://github.com/yetone/magpie/commits?author=szoxidy) |
 
-- **[yetone/magpie](https://github.com/yetone/magpie)** — 已合入 2 次提交：
-  - [`cc19c48a`](https://github.com/yetone/magpie/commit/cc19c48a) — `gateway tests: compare Skydive candidates with their transport (#11424)`
-  - [`26144c42`](https://github.com/yetone/magpie/commit/26144c42) — `gateway tests: ignore process-wide allocation noise in signers check`
+### 📝 最新博客
+
+<!-- BLOG-POST-LIST:START -->
+- [B站常见无效弹幕屏蔽规则 | 正则匹配](https://blog.szoxidy.com/posts/bilibili-danmaku-regex-36002/) `2026-11-11`
+- [Sublime Text 4213 / 4215 注册解锁](https://blog.szoxidy.com/posts/sublime-text-4213-seven-byte-patch/) `2026-09-21`
+- [十种经典排序算法整理](https://blog.szoxidy.com/posts/ten-classic-sorting-algorithms/) `2026-08-30`
+- [第一篇文章](https://blog.szoxidy.com/posts/%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0/) `2023-11-16`
+<!-- BLOG-POST-LIST:END -->
 
 有些笔记以前就写过，得空才慢慢翻出来整理。博客和小站都会接着更，想到什么就改什么。
 
