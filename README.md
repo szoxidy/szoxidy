@@ -37,6 +37,7 @@
 | 🧭 **[websites](https://github.com/szoxidy/websites)** | 个人网站导航，收集常用网站与工具 | [www.szoxidy.com/websites](https://www.szoxidy.com/websites/) |
 | 🎆 **放一场烟花** | 像素城市烟花小站 | [firework.szoxidy.com](https://firework.szoxidy.com/) |
 | 🟢 **服务状态** | 自托管站点可用性监控 | [status.szoxidy.com](https://status.szoxidy.com/) |
+| 📖 **双语阅读** | 中英双向分级阅读与 MDN 文档库 | [reading.szoxidy.com](https://reading.szoxidy.com/) |
 
 ### 🤝 开源贡献
 
