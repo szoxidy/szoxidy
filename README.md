@@ -42,7 +42,7 @@
 
 | 项目 | 参与方向 | 记录 |
 | --- | --- | --- |
-| **[yetone/magpie](https://github.com/yetone/magpie)** &nbsp;<img src="https://img.shields.io/github/stars/yetone/magpie?style=flat-square&amp;logo=github&amp;label=&amp;color=5B6EAE" alt="stars" align="absmiddle"> | Go 网关与测试稳定性修复 | [查看合并提交](https://github.com/yetone/magpie/commits?author=szoxidy) |
+| **[yetone/magpie](https://github.com/yetone/magpie)** &nbsp;<img src="https://img.shields.io/github/stars/yetone/magpie?style=flat-square&amp;logo=github&amp;label=&amp;color=5B6EAE" alt="stars" align="absmiddle"> | Go 网关、GUI 与跨端问题修复 | [查看合并提交](https://github.com/yetone/magpie/commits?author=szoxidy) |
 
 ### 📝 最新博客
 
