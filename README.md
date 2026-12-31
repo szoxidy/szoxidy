@@ -10,20 +10,15 @@
 ### 🧩 正在使用和学习
 
 <p align="center">
-  <a href="https://www.python.org/" title="Python"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/python-light.svg"><img src="./icons/python-dark.svg" alt="Python" title="Python" width="48" height="48"></picture></a>&nbsp;
-  <a href="https://isocpp.org/" title="C++"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/cpp-light.svg"><img src="./icons/cpp-dark.svg" alt="C++" title="C++" width="48" height="48"></picture></a>&nbsp;
-  <a href="https://go.dev/" title="Go"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/go-light.svg"><img src="./icons/go-dark.svg" alt="Go" title="Go" width="48" height="48"></picture></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/js-light.svg"><img src="./icons/js-dark.svg" alt="JavaScript" title="JavaScript" width="48" height="48"></picture></a>&nbsp;
-  <a href="https://www.typescriptlang.org/" title="TypeScript"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/ts-light.svg"><img src="./icons/ts-dark.svg" alt="TypeScript" title="TypeScript" width="48" height="48"></picture></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/html-light.svg"><img src="./icons/html-dark.svg" alt="HTML" title="HTML" width="48" height="48"></picture></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/css-light.svg"><img src="./icons/css-dark.svg" alt="CSS" title="CSS" width="48" height="48"></picture></a>
-  <br>
-  <a href="https://sass-lang.com/" title="Sass / SCSS"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/sass-light.svg"><img src="./icons/sass-dark.svg" alt="Sass / SCSS" title="Sass / SCSS" width="48" height="48"></picture></a>&nbsp;
-  <a href="https://vuejs.org/" title="Vue"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/vue-light.svg"><img src="./icons/vue-dark.svg" alt="Vue" title="Vue" width="48" height="48"></picture></a>&nbsp;
-  <a href="https://react.dev/" title="React"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/react-light.svg"><img src="./icons/react-dark.svg" alt="React" title="React" width="48" height="48"></picture></a>&nbsp;
-  <a href="https://nodejs.org/" title="Node.js"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/nodejs-light.svg"><img src="./icons/nodejs-dark.svg" alt="Node.js" title="Node.js" width="48" height="48"></picture></a>&nbsp;
-  <a href="https://git-scm.com/" title="Git"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/git-light.svg"><img src="./icons/git-dark.svg" alt="Git" title="Git" width="48" height="48"></picture></a>&nbsp;
-  <a href="https://obsidian.md/" title="Obsidian"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/obsidian-light.svg"><img src="./icons/obsidian-dark.svg" alt="Obsidian" title="Obsidian" width="48" height="48"></picture></a>
+  <a href="https://www.python.org/" title="Python"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/python-light.svg"><img src="./icons/python-dark.svg" alt="Python" title="Python" width="38" height="38"></picture></a>&nbsp;
+  <a href="https://isocpp.org/" title="C++"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/cpp-light.svg"><img src="./icons/cpp-dark.svg" alt="C++" title="C++" width="38" height="38"></picture></a>&nbsp;
+  <a href="https://go.dev/" title="Go"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/go-light.svg"><img src="./icons/go-dark.svg" alt="Go" title="Go" width="38" height="38"></picture></a>&nbsp;
+  <a href="https://www.typescriptlang.org/" title="TypeScript"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/ts-light.svg"><img src="./icons/ts-dark.svg" alt="TypeScript" title="TypeScript" width="38" height="38"></picture></a>&nbsp;
+  <a href="https://vuejs.org/" title="Vue"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/vue-light.svg"><img src="./icons/vue-dark.svg" alt="Vue" title="Vue" width="38" height="38"></picture></a>&nbsp;
+  <a href="https://react.dev/" title="React"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/react-light.svg"><img src="./icons/react-dark.svg" alt="React" title="React" width="38" height="38"></picture></a>&nbsp;
+  <a href="https://nodejs.org/" title="Node.js"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/nodejs-light.svg"><img src="./icons/nodejs-dark.svg" alt="Node.js" title="Node.js" width="38" height="38"></picture></a>&nbsp;
+  <a href="https://git-scm.com/" title="Git"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/git-light.svg"><img src="./icons/git-dark.svg" alt="Git" title="Git" width="38" height="38"></picture></a>&nbsp;
+  <a href="https://obsidian.md/" title="Obsidian"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/obsidian-light.svg"><img src="./icons/obsidian-dark.svg" alt="Obsidian" title="Obsidian" width="38" height="38"></picture></a>
 </p>
 
 ### 📦 个人项目与小站
@@ -32,7 +27,7 @@
 | --- | --- | --- |
 | 📝 **[szoxidy.github.io](https://github.com/szoxidy/szoxidy.github.io)** | 个人博客，记录算法笔记、工具排错与静态站点折腾 | [blog.szoxidy.com](https://blog.szoxidy.com/) |
 | 📚 **[media-shelf](https://github.com/szoxidy/media-shelf)** | 书页与光影，纯静态书影音收藏与浏览器 EPUB/PDF 阅读器 | [shelf.szoxidy.com](https://shelf.szoxidy.com/) |
-| 📊 **[umami-lens](https://github.com/szoxidy/umami-lens)** | 极简自托管 Umami 统计工作台，含独立世界 / 省州地图 | [stats.szoxidy.com](https://stats.szoxidy.com/) |
+| 📊 **[umami-lens](https://github.com/szoxidy/umami-lens)** | 极简自托管 Umami 统计工作台，含独立世界 / 省州地图 | [umami-lens.vercel.app](https://umami-lens.vercel.app/) |
 | 🎮 **[lol-stats-card](https://github.com/szoxidy/lol-stats-card)** | 英雄联盟战绩 SVG 卡片工作台，零依赖多队列筛选 | [lol.szoxidy.com](https://lol.szoxidy.com/) |
 | 🧭 **[websites](https://github.com/szoxidy/websites)** | 个人网站导航，收集常用网站与工具 | [www.szoxidy.com/websites](https://www.szoxidy.com/websites/) |
 | 🎆 **放一场烟花** | 像素城市烟花小站 | [firework.szoxidy.com](https://firework.szoxidy.com/) |
@@ -43,16 +38,17 @@
 
 | 项目 | 参与方向 | 记录 |
 | --- | --- | --- |
-| **[yetone/magpie](https://github.com/yetone/magpie)** &nbsp;<img src="https://img.shields.io/github/stars/yetone/magpie?style=flat-square&amp;logo=github&amp;label=&amp;color=5B6EAE" alt="stars" align="absmiddle"> | Go 网关、GUI 与跨端问题修复 | [查看合并提交](https://github.com/yetone/magpie/commits?author=szoxidy) |
+| **[yetone/magpie](https://github.com/yetone/magpie)** &nbsp;<img src="https://img.shields.io/github/stars/yetone/magpie?style=flat-square&amp;logo=github&amp;label=&amp;color=5B6EAE" alt="stars" align="absmiddle"> | Go 网关、Provider、GUI 与跨端修复 | [查看合并提交](https://github.com/yetone/magpie/commits?author=szoxidy) |
 
 ### 📝 最新博客
 
 <!-- BLOG-POST-LIST:START -->
-- [B站常见无效弹幕屏蔽规则 | 正则匹配](https://blog.szoxidy.com/posts/bilibili-danmaku-regex-36002/) `2026-11-11`
-- [Sublime Text 4213 / 4215 注册解锁](https://blog.szoxidy.com/posts/sublime-text-4213-seven-byte-patch/) `2026-09-21`
-- [十种经典排序算法整理](https://blog.szoxidy.com/posts/ten-classic-sorting-algorithms/) `2026-08-30`
-- [第一篇文章](https://blog.szoxidy.com/posts/%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0/) `2023-11-16`
+- <samp>2026-11-11</samp> — [B站常见无效弹幕屏蔽规则 | 正则匹配](https://blog.szoxidy.com/posts/bilibili-danmaku-regex-36002/)
+- <samp>2026-09-21</samp> — [Sublime Text 4213 / 4215 注册解锁](https://blog.szoxidy.com/posts/sublime-text-4213-seven-byte-patch/)
+- <samp>2026-08-30</samp> — [十种经典排序算法整理](https://blog.szoxidy.com/posts/ten-classic-sorting-algorithms/)
 <!-- BLOG-POST-LIST:END -->
+
+<samp><a href="https://blog.szoxidy.com/archives/">全部文章 →</a> · <a href="https://blog.szoxidy.com/categories/">分类</a> · <a href="https://blog.szoxidy.com/">博客首页</a></samp>
 
 ---
 

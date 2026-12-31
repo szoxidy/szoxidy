@@ -3,6 +3,7 @@ import path from 'node:path';
 
 const BLOG_ORIGIN = 'https://blog.szoxidy.com';
 const MAX_POSTS = 5;
+const EXCLUDED_TITLES = new Set(['第一篇文章']);
 const START_MARKER = '<!-- BLOG-POST-LIST:START -->';
 const END_MARKER = '<!-- BLOG-POST-LIST:END -->';
 
@@ -22,10 +23,12 @@ function escapeLinkLabel(text) {
 
 function parseLatestPosts(html) {
   const posts = [];
-  const cardPattern = /recent-post-info[\s\S]*?<a class="article-title" href="([^"]+)" title="([^"]+)"[\s\S]*?<span class="post-meta-date">[\s\S]*?<time[^>]*>(\d{4}-\d{2}-\d{2})<\/time>/g;
+  const cardPattern =
+    /recent-post-info[\s\S]*?<a class="article-title" href="([^"]+)" title="([^"]+)"[\s\S]*?<span class="post-meta-date">[\s\S]*?<time[^>]*>(\d{4}-\d{2}-\d{2})<\/time>/g;
   for (const match of html.matchAll(cardPattern)) {
     const [, href, rawTitle, date] = match;
     const title = decodeHtml(rawTitle).trim();
+    if (EXCLUDED_TITLES.has(title)) continue;
     const url = new URL(href, BLOG_ORIGIN).toString();
     posts.push({ title, url, date });
     if (posts.length >= MAX_POSTS) break;
@@ -55,7 +58,7 @@ if (start === -1 || end === -1 || end < start) {
 }
 
 const listBlock = posts
-  .map(post => `- [${escapeLinkLabel(post.title)}](${post.url}) \`${post.date}\``)
+  .map(post => `- <samp>${post.date}</samp> — [${escapeLinkLabel(post.title)}](${post.url})`)
   .join('\n');
 
 const next = `${current.slice(0, start + START_MARKER.length)}\n${listBlock}\n${current.slice(end)}`;
