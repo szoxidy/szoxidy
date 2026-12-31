@@ -10,15 +10,29 @@
 ### 🧩 正在使用和学习
 
 <p align="center">
-  <a href="https://www.python.org/" title="Python"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/python-light.svg"><img src="./icons/python-dark.svg" alt="Python" title="Python" width="38" height="38"></picture></a>&nbsp;
-  <a href="https://isocpp.org/" title="C++"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/cpp-light.svg"><img src="./icons/cpp-dark.svg" alt="C++" title="C++" width="38" height="38"></picture></a>&nbsp;
-  <a href="https://go.dev/" title="Go"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/go-light.svg"><img src="./icons/go-dark.svg" alt="Go" title="Go" width="38" height="38"></picture></a>&nbsp;
-  <a href="https://www.typescriptlang.org/" title="TypeScript"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/ts-light.svg"><img src="./icons/ts-dark.svg" alt="TypeScript" title="TypeScript" width="38" height="38"></picture></a>&nbsp;
-  <a href="https://vuejs.org/" title="Vue"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/vue-light.svg"><img src="./icons/vue-dark.svg" alt="Vue" title="Vue" width="38" height="38"></picture></a>&nbsp;
-  <a href="https://react.dev/" title="React"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/react-light.svg"><img src="./icons/react-dark.svg" alt="React" title="React" width="38" height="38"></picture></a>&nbsp;
-  <a href="https://nodejs.org/" title="Node.js"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/nodejs-light.svg"><img src="./icons/nodejs-dark.svg" alt="Node.js" title="Node.js" width="38" height="38"></picture></a>&nbsp;
-  <a href="https://git-scm.com/" title="Git"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/git-light.svg"><img src="./icons/git-dark.svg" alt="Git" title="Git" width="38" height="38"></picture></a>&nbsp;
-  <a href="https://obsidian.md/" title="Obsidian"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/obsidian-light.svg"><img src="./icons/obsidian-dark.svg" alt="Obsidian" title="Obsidian" width="38" height="38"></picture></a>
+  <a href="https://www.python.org/" title="Python"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/python-light.svg"><img src="./icons/python-dark.svg" alt="Python" title="Python" width="84" height="30"></picture></a>&nbsp;
+  <a href="https://isocpp.org/" title="C++"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/cpp-light.svg"><img src="./icons/cpp-dark.svg" alt="C++" title="C++" width="69" height="30"></picture></a>&nbsp;
+  <a href="https://go.dev/" title="Go"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/go-light.svg"><img src="./icons/go-dark.svg" alt="Go" title="Go" width="60" height="30"></picture></a>&nbsp;
+  <a href="https://www.typescriptlang.org/" title="TypeScript"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/ts-light.svg"><img src="./icons/ts-dark.svg" alt="TypeScript" title="TypeScript" width="103" height="30"></picture></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/js-light.svg"><img src="./icons/js-dark.svg" alt="JavaScript" title="JavaScript" width="100" height="30"></picture></a>&nbsp;
+  <a href="https://kotlinlang.org/" title="Kotlin"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/kotlin-light.svg"><img src="./icons/kotlin-dark.svg" alt="Kotlin" title="Kotlin" width="77" height="30"></picture></a>&nbsp;
+  <a href="https://www.swift.org/" title="Swift"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/swift-light.svg"><img src="./icons/swift-dark.svg" alt="Swift" title="Swift" width="72" height="30"></picture></a>
+  <br>
+  <a href="https://vuejs.org/" title="Vue"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/vue-light.svg"><img src="./icons/vue-dark.svg" alt="Vue" title="Vue" width="65" height="30"></picture></a>&nbsp;
+  <a href="https://react.dev/" title="React"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/react-light.svg"><img src="./icons/react-dark.svg" alt="React" title="React" width="75" height="30"></picture></a>&nbsp;
+  <a href="https://vite.dev/" title="Vite"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/vite-light.svg"><img src="./icons/vite-dark.svg" alt="Vite" title="Vite" width="66" height="30"></picture></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/html-light.svg"><img src="./icons/html-dark.svg" alt="HTML5" title="HTML5" width="84" height="30"></picture></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/css-light.svg"><img src="./icons/css-dark.svg" alt="CSS" title="CSS" width="65" height="30"></picture></a>&nbsp;
+  <a href="https://sass-lang.com/" title="Sass"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/sass-light.svg"><img src="./icons/sass-dark.svg" alt="Sass" title="Sass" width="68" height="30"></picture></a>&nbsp;
+  <a href="https://nodejs.org/" title="Node.js"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/nodejs-light.svg"><img src="./icons/nodejs-dark.svg" alt="Node.js" title="Node.js" width="86" height="30"></picture></a>
+  <br>
+  <a href="https://www.docker.com/" title="Docker"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/docker-light.svg"><img src="./icons/docker-dark.svg" alt="Docker" title="Docker" width="83" height="30"></picture></a>&nbsp;
+  <a href="https://nginx.org/" title="Nginx"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/nginx-light.svg"><img src="./icons/nginx-dark.svg" alt="Nginx" title="Nginx" width="77" height="30"></picture></a>&nbsp;
+  <a href="https://www.postgresql.org/" title="PostgreSQL"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/postgresql-light.svg"><img src="./icons/postgresql-dark.svg" alt="PostgreSQL" title="PostgreSQL" width="109" height="30"></picture></a>&nbsp;
+  <a href="https://www.sqlite.org/" title="SQLite"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/sqlite-light.svg"><img src="./icons/sqlite-dark.svg" alt="SQLite" title="SQLite" width="80" height="30"></picture></a>&nbsp;
+  <a href="https://www.cloudflare.com/" title="Cloudflare"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/cloudflare-light.svg"><img src="./icons/cloudflare-dark.svg" alt="Cloudflare" title="Cloudflare" width="102" height="30"></picture></a>&nbsp;
+  <a href="https://git-scm.com/" title="Git"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/git-light.svg"><img src="./icons/git-dark.svg" alt="Git" title="Git" width="60" height="30"></picture></a>&nbsp;
+  <a href="https://obsidian.md/" title="Obsidian"><picture><source media="(prefers-color-scheme: light)" srcset="./icons/obsidian-light.svg"><img src="./icons/obsidian-dark.svg" alt="Obsidian" title="Obsidian" width="94" height="30"></picture></a>
 </p>
 
 ### 📦 个人项目与小站
